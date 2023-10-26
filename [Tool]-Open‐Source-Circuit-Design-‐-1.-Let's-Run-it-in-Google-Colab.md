@@ -1,6 +1,13 @@
 <!-- CSS Script -->
 <!-- Version: 2021-06-10 -->
-<span style="display: block; margin-left: auto; margin-right: auto; width: 50%;">Your content here</span>
+<style>
+    center{
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+      width: 50%;
+    }
+</style>
 <!-- CSS Script -->
 
 ![image](https://github.com/KwantaeKim/open-source-circuit/assets/62602486/2c2d18f3-82e7-4431-9f5e-929f2d739bca)
