@@ -6,6 +6,6 @@ Once you design a circuit, whether for a school (e.g., research group) or a comp
 
 If Cadence or Synopsys tools aren't provided by a school or company (obtaining tool licenses can be quite expensive), it seems to be almost impossible to even design or test a simple circuit in today's chip design community. Thus, it's an activity geared towards fostering open-source design tools and sharing open-source circuit designs to allow more people to enjoy chip design.
 
-![](https://blog.kakaocdn.net/dn/dsdrnI/btsi2e7MnNY/auvc7LFLZYqRhlTYOcF9IK/img.gif)
+<center>![](https://blog.kakaocdn.net/dn/dsdrnI/btsi2e7MnNY/auvc7LFLZYqRhlTYOcF9IK/img.gif)</center>
 
 From the perspective of those who have adapted to traditional Cadence and Synopsys tools, using open-source tools for design and applying for grants provided by SSCS is a great opportunity to take advantage of.
