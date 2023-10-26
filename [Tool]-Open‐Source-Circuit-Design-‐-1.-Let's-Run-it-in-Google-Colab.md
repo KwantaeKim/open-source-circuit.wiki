@@ -1,4 +1,4 @@
-/* CSS Script / Version: 2021-06-10 */
+<!-- CSS Script / Version: 2021-06-10 -->
 .center {
   display: block;
   margin-left: auto;
