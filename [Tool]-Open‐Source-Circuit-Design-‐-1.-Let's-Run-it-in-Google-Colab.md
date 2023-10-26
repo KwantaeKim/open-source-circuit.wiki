@@ -1,3 +1,11 @@
+/* CSS Script / Version: 2021-06-10 */
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;
+}
+
 ![image](https://github.com/KwantaeKim/open-source-circuit/assets/62602486/2c2d18f3-82e7-4431-9f5e-929f2d739bca)
 
 The Solid-State Circuit Society (SSCS) has been running an ongoing initiative since 2023 that gradually promotes something related to the Open-Source Ecosystem. When comparing the chip design community to the deep learning community, there's a significant aspect of being closed and lacking reproducibility.
