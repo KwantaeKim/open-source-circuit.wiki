@@ -6,4 +6,5 @@ This issue has created a high barrier to entry for those interested in chip desi
 
 <p align="center"><img src='https://blog.kakaocdn.net/dn/dsdrnI/btsi2e7MnNY/auvc7LFLZYqRhlTYOcF9IK/img.gif'></p>
 
-Actually, for those already familiar with existing tools like `Cadence` and `Synopsys`, it is a really nice opportunity to take advantage of applying for a grant or enjoying international friendship opportunities through collaborations, with `Open-Source Tools!!`
+Actually, for those already familiar with existing tools like `Cadence` and `Synopsys`, it is a really nice opportunity to take advantage of applying for a grant or enjoying international friendship opportunities through collaborations,
+<p align="center">`With Open-Source Tools!!`</p>
