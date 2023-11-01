@@ -29,5 +29,6 @@ Fortunately, thanks to a fantastic collaboration with Google, PDKs for `SkyWater
 <img src='https://blog.kakaocdn.net/dn/dsdrnI/btsi2e7MnNY/auvc7LFLZYqRhlTYOcF9IK/img.gif' width='250'>
 <img src='https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FxN3Bd%2FbtsjcacawaU%2FmqzpCPgcql0PdQCFzS1bb0%2Fimg.png' width='300'>
 </p>
-<p align="center"></p>
+
+So, having the library makes it possible to reach the tape-out ready GDS. You can even find an [SSC-L paper](https://ieeexplore.ieee.org/abstract/document/9816083) publication with a `Silicon-Verified` temperature sensor using SkyWater 130nm!
 
