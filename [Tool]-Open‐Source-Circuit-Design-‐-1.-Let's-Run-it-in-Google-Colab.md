@@ -32,3 +32,31 @@ Fortunately, thanks to a fantastic collaboration with Google, PDKs for `SkyWater
 
 So, having the library makes it possible to reach the tape-out ready GDS. You can even find an [SSC-L paper](https://ieeexplore.ieee.org/abstract/document/9816083) publication with a `Silicon-Verified` temperature sensor using SkyWater 130nm!
 
+<br><br>
+
+---
+
+<br><br>
+
+# 2. SSCS Program
+
+At SSCS, they're going to offer various activities in this regard. There are two big ones:
+
+- "PICO" Open-Source Chipathon
+- "Code-a-Chip" Travel Grant Awards
+
+led by Boris Murmann (University of Hawaii) and Mehdi Saligane (University of Michigan)
+
+## 2.1. PICO Chipathon
+
+PICO Chipathon is a program supported by SSCS, taking you from tape-out to PCB creation. If you're a student looking to make your CV fancier, I would like to suggest forming a team and diving into this. It's an SSCS-supported activity and even paper-worthy.
+
+But there's a thing to note – it's all about building the open-source ecosystem. You've got to use open-source tools and PDKs and share your chip design on GitHub.
+
+Round up a team of about ~3 members (note: only yourself as a team is also possible) and submit your proposal before the deadline, then you'll be in the review process. Selected teams meet regularly through Zoom, sometimes get some useful circuit lectures from experts, share circuit thoughts, and work together until the tape-out deadline.
+
+Up until now, we've had teams in 2021 and 2022, and this year too, they've opened the doors for aspiring chip adventurers. (This year, the deadline was May 1st)
+
+
+
+
