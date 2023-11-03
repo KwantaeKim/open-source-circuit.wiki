@@ -58,3 +58,14 @@ Round up a team of about ~3 members (note: only yourself as a team is also possi
 Up until now, we've had teams in 2021 and 2022, and this year too, they've opened the doors for aspiring chip adventurers. (This year, the deadline was May 8st)
 
 [SSCS PICO Chipathon Link](https://sscs.ieee.org/about/tc-ose/sscs-pico-design-contest)
+
+<br><br>
+
+---
+
+<br><br>
+
+<<< Kwantae Kim >>>
+
+Google Scholar: https://scholar.google.com/citations?user=YcWEaGIAAAAJ&hl=en
+Linkedin: www.linkedin.com/in/kwantae-kim-930365141
