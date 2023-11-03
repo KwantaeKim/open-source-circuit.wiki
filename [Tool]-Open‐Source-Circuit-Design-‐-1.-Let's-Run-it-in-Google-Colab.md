@@ -68,4 +68,5 @@ Up until now, we've had teams in 2021 and 2022, and this year too, they've opene
 <<< Kwantae Kim >>>
 
 Google Scholar: https://scholar.google.com/citations?user=YcWEaGIAAAAJ&hl=en
+
 Linkedin: www.linkedin.com/in/kwantae-kim-930365141
