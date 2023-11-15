@@ -4,7 +4,7 @@ J. Huang and P. P. Mercier, "[A Distortion-Free VCO-Based Sensor-to-Digital Fron
 
 I also did Verilog RTL design, logic synthesis, place-and-route, and chip measurements of the digital ΔΣ modulator before, but I still remember struggling to find the literature to study the principle of this circuit.
 
-We can see many materials out there on the web, for getting into ΔΣ modulators, especially with "analog-input + digital-out", which is ADC. But the digital ΔΣ modulators are operating with "digital-input + digital-out" and there is too limited stuff to study REALLY basic principles.
+We can see many materials out there on the web, for getting into ΔΣ modulators, especially with "Analog-Input + Digital-Output", which is ADC. But the digital ΔΣ modulators are operating with "Digital-Input + Digital-Output" and there is too limited stuff to study REALLY basic principles.
 
 Maybe I am not good at Googling, or maybe I am not smart enough thus find myself following up on the basics of digital ΔΣ modulators very hard. Maybe some people find these things very easy, like "Oh it's not different from ΔΣ ADC", then I would envy you 😢.
 
