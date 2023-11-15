@@ -1,4 +1,4 @@
-Digital ΔΣ Modulator has been widely used in Fractional-N PLL, Audio-DAC, etc, by both academia and industry. These days people are even applying it to ΔΣ ADC for bio-signal acquisition.
+Digital ΔΣ Modulator has been widely used in Fractional-N PLL, Audio-DAC, etc, by both academia and industry. These days people are even applying it to ΔΣ ADCs for bio-signal acquisition.
 
 J. Huang and P. P. Mercier, "[A Distortion-Free VCO-Based Sensor-to-Digital Front-End Achieving 178.9dB FoM and 128dB SFDR with a Calibration-Free Differential Pulse-Code Modulation Technique](https://doi.org/10.1109/ISSCC42613.2021.9365950)," ISSCC 2021
 
