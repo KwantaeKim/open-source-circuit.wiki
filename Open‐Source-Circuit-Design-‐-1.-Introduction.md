@@ -30,7 +30,7 @@ Fortunately, thanks to a fantastic collaboration with Google, PDKs for `SkyWater
 <img src='https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FxN3Bd%2FbtsjcacawaU%2FmqzpCPgcql0PdQCFzS1bb0%2Fimg.png' width='300'>
 </p>
 
-So, having the library makes it possible to reach the tape-out ready GDS. You can even find an [SSC-L paper](https://ieeexplore.ieee.org/abstract/document/9816083) publication with a `Silicon-Verified` temperature sensor using SkyWater 130nm!
+So, having the library makes it possible to reach the tape-out-ready GDS. You can even find an [SSC-L paper](https://ieeexplore.ieee.org/abstract/document/9816083) publication with a `Silicon-Verified` temperature sensor using SkyWater 130nm!
 
 <br><br>
 
@@ -68,6 +68,18 @@ Prior grantees were invited to ISSCC in San Francisco and the VLSI Symposium in 
 Note: The VLSI Symposium is always shifting the conference place bi-annually, between Kyoto and Hawaii. VLSI Symposium 2024 will be happening in Hawaii in 2024!
 
 [SSCS Code-a-Chip Link](https://sscs.ieee.org/membership/awards/ieee-sscs-code-a-chip-travel-grant-awards)
+
+<br><br>
+
+---
+
+<br><br>
+
+# 3. Why do I Write This Post
+
+Well, you might feel tricky as you encounter open-source tools for the first time. To share my experience, I was familiar with `Cadence Virtuoso` only, what I knew about Linux-related commands were just a few like `cd, rm, ls`, etc. In addition, I knew what was Github but didn't have a chance to use Github even until my 3rd-year Ph.D. course.
+
+But if you want to use all of these open-source chip design tools, it is better to be familiar with Git and terminal-based commands. This post series is supposed to help those people like me who do not know much about open-source tools.
 
 <br><br>
 
