@@ -1,7 +1,5 @@
 Welcome to the open-source-circuit wiki!
 
-<br><br>
-
 ---
 
 **Kwantae Kim**<br>
