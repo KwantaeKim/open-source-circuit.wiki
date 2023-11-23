@@ -16,6 +16,10 @@ This article is for those folks who are feeling very similar way as I did.
 
 <br><br>
 
+Digital ΔΣ modulator converts multi-bit digital input data into the lower-bit stream while maintaining the effective resolution of the data. This is achievable by spreading out the low-bit data in the time domain, and the original data can be recovered after averaging it out. Of course, as we are trying to represent the high-precision data with low-precision data, we are facing quantization/truncation errors that must be dealt with carefully.
+
+
+
 Writing ...
 
 <br><br>
