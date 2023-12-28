@@ -57,7 +57,7 @@ But there's a thing to note – it's all about building the open-source ecosyste
 
 Round up a team of about ~3 members (note: only yourself as a team is also possible) and submit your proposal before the deadline, then you'll be in the review process. Selected teams meet regularly through Zoom, sometimes get some useful circuit lectures from experts, share circuit thoughts, and work together until the tape-out deadline.
 
-Up until now, we've had teams in 2021 and 2022, and this year too, they've opened the doors for aspiring chip adventurers. (This year, the deadline was May 8st)
+Up until now, we've had teams in 2021 and 2022, and 2023 too, they've opened the doors for aspiring chip adventurers. (In 2023, the deadline was May 8st)
 
 [SSCS PICO Chipathon Link](https://sscs.ieee.org/about/tc-ose/sscs-pico-design-contest)
 
