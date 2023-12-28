@@ -79,9 +79,9 @@ Note: The `IEEE VLSI Symposium` is always shifting the conference place bi-annua
 
 # 3. Why do I Write This Post
 
-Well, you might feel tricky as you encounter open-source tools for the first time. To share my experience, I was familiar with `Cadence Virtuoso` only, what I knew about Linux-related commands were just a few like `cd, rm, ls`, etc. In addition, I knew what was Github but didn't have a chance to use Github even until my 3rd-year Ph.D. course.
+Well, you might feel tricky as you encounter open-source tools for the first time. In my case, I was merely familiar with `Cadence Virtuoso` only, what I knew about Linux-related commands were just a few like `cd, rm, ls`, etc. In addition, I knew what was Github but didn't have a chance to use Github even until my 3rd-year Ph.D. course.
 
-But if you want to use all of these open-source chip design tools, it is better to be familiar with Git and terminal-based commands. This post series is supposed to help those people like me who do not know much about open-source tools.
+But if you want to use all of these open-source chip design tools, it is better to be familiar with Git and terminal-based commands. This post series is supposed to help those people like me who know little about open-source tools.
 
 <br><br>
 
