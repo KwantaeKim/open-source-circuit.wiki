@@ -65,9 +65,9 @@ Up until now, we've had teams in 2021 and 2022, and 2023 too, they've opened the
 
 The Code-a-Chip grant applications are made with the Jupyter Notebook. The Jupyter Notebook is a popular Python editor. The procedure is: you design your circuit, you make your design runnable within the Jupyter Notebook environment, you make your design public on Github, and submit it to the grant.
 
-Prior grantees were invited to ISSCC in San Francisco and the VLSI Symposium in Kyoto. The SSCS covers expenses like conference registration, flight, and accommodation within specified limits. There will be a separate session for the open-source code-a-chip presentation, which means, you will get the chance to showcase your design at these prestigious chip design conferences! This is actually a very nice opportunity to add an SSCS award to your CV and make your profile special.
+Prior grantees were invited to the `IEEE ISSCC` in `San Francisco (USA)` and the `IEEE VLSI Symposium` in `Kyoto (Japan)`. The SSCS covers expenses like conference registration, flight, and accommodation within specified limits. There will be a separate session for the open-source code-a-chip presentation, which means, you will get the chance to showcase your design at these prestigious IEEE chip design conferences! This is actually a very nice opportunity to add an SSCS award to your CV and make your profile special.
 
-Note: The VLSI Symposium is always shifting the conference place bi-annually, between Kyoto and Hawaii. VLSI Symposium 2024 will be happening in Hawaii in 2024!
+Note: The `IEEE VLSI Symposium` is always shifting the conference place bi-annually, between `Kyoto` and `Hawaii`. The VLSI Symposium will be happening in Hawaii in 2024!
 
 [SSCS Code-a-Chip Link](https://sscs.ieee.org/membership/awards/ieee-sscs-code-a-chip-travel-grant-awards)
 
