@@ -18,7 +18,7 @@ Here's the thing: if you're already a pro with `Cadence` or `Synopsys`, you're i
 
 <p align="center"><img src='https://github.com/KwantaeKim/open-source-circuit/assets/62602486/f9c1136f-aa0a-4da0-aa84-d3640e131b8e' width='500'></p>
 
-Okay, let's say: You've got these fancy open-source tools. But here's the thing - to play around with your design Legos, you need the Lego pieces (PDK). You might ask: "But just acquiring these Lego components can be incredibly expensive!"
+Okay, let's say: You've got these fancy open-source tools. But here's the thing - to play around with your design `Lego`s, you need the `Lego` pieces (PDK). You might ask: "But even acquiring these Lego components is incredibly expensive!"
 
 For instance, obtaining a device library (or standard cell library), which can only be obtained through an NDA with a foundry like TSMC, raises questions about its feasibility.
 
