@@ -2,7 +2,7 @@
 
 Since 2023, the `Solid-State Circuit Society (SSCS)` has been on a mission to shake things up with their `Open-Source Ecosystem` initiative. We see, the chip design community has been a bit isolated compared to the AI algorithm development side.
 
-Now, the chip design has a high barrier to entry for newcomers, as access to tools like Cadence and Synopsys is almost impossible for personal usage because of their license costs. Of course, if you're in a university or company, you have access, but what if not? This initiative encourages people to try designing circuits using open-source tools and open-source device libraries, namely Process Design Kit (PDK).
+Now, the chip design has a high barrier to entry for newcomers, as access to tools like `Cadence` and `Synopsys` is almost impossible for personal usage because of their license costs. Of course, if you're in a university or company, you have access, but what if not? This initiative encourages people to try designing circuits using open-source tools and open-source device libraries, namely Process Design Kit (PDK).
 
 Here's the thing: if you're already a pro with `Cadence` or `Synopsys`, you're in for a treat. It is a really nice opportunity to take advantage of applying for a grant or enjoying international friendship opportunities through collaborations,
 <p align="center"><img src='https://blog.kakaocdn.net/dn/dsdrnI/btsi2e7MnNY/auvc7LFLZYqRhlTYOcF9IK/img.gif' width='300'></p>
