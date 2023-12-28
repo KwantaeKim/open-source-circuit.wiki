@@ -32,6 +32,8 @@ Fortunately, thanks to a fantastic collaboration with Google, PDKs for `SkyWater
 
 So, having the library makes it possible to reach the tape-out-ready GDS. You can even find an [SSC-L paper](https://ieeexplore.ieee.org/abstract/document/9816083) publication with a `Silicon-Verified` temperature sensor using SkyWater 130nm!
 
+![image](https://github.com/KwantaeKim/open-source-circuit/assets/62602486/04752961-7424-4b58-b758-0ee399e113ef)
+
 <br><br>
 
 ---
